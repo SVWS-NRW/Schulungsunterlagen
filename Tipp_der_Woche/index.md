@@ -1,8 +1,9 @@
 # :bulb: Tipp der Woche
 
 ## :point_right: SVWS-Hack der Woche   
-| :date: 23.11.2026 | :information_source: [Benutzer anlegen im Client](./SVWS-Hack_der_Woche/benutzerImClient.md) |
+| :date: 30.11.2026 | :information_source: [Fehlenden Abschnitt anlegen](./SVWS-Hack_der_Woche/fehlenderAbschnitt.md) |
 |------------------|----------------------------------------------------------------------------------|
+| :date: 23.11.2026 | :information_source: [Benutzer anlegen im Client](./SVWS-Hack_der_Woche/benutzerImClient.md) |
 | :date: 16.11.2026 | :information_source: [SVWS-Server Modi](./SVWS-Hack_der_Woche/SVWS-ServerModi.md) |
 | :date: 02.11.2026 | :information_source: [Release und Schild3-Doku](./SVWS-Hack_der_Woche/release15.md) |
 | :date: 12.10.2026 | :information_source: [Bug in der Oberstufenapp](./SVWS-Hack_der_Woche/bugInOberstufenapp.md) |
