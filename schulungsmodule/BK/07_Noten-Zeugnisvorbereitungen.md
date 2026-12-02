@@ -46,11 +46,14 @@ Im ersten Halbjahr kommen insbesondere folgende Zeugnisarten infrage:
 
 Auch bei Bildungsgängen, die zum Ende des ersten Halbjahres enden – beispielsweise bei bestimmten 3,5-jährigen Bildungsgängen –, können Abschluss- oder Abgangszeugnisse erforderlich sein.
 
-Die konkrete Vorbereitung und der Druck der jeweiligen Zeugnisse werden im folgenden Kapitel behandelt.
+**Wichtig:** Beim regulären Halbjahreswechsel findet keine Versetzungsentscheidung statt. Eine Versetzungs- und Abschlussberechnung ist dafür nicht erforderlich.
+
 
 ## 6.2 [Zeugnisse und Abschlüsse im zweiten Halbjahr vorbereiten](https://schild3.svws-nrw.de/einstieg/grundlagen/zeugnisvorbereitungen-und-zeugnisdruck-einfuehrung-in-schild-nrw.html)
 
 Zeitraum: Die Unterrichtszuordnungen und Notendateien werden im Frühjahr geprüft. Die eigentliche Zeugnisvorbereitung erfolgt zum Ende des Schuljahres.
+
+**Für die Fortbildung:** Führen Sie an den Schulungsrechnern zunächst den Halbjahreswechsel durch. Dadurch befinden sich die Teilnehmenden im zweiten Halbjahr und können die folgenden Arbeitsschritte direkt in der Schulungsumgebung nachvollziehen und üben.
 
 Die ersten vier Arbeitsschritte entsprechen denen des ersten Halbjahres und werden in gleicher Weise durchgeführt:
 
@@ -69,7 +72,15 @@ Bei bestimmten Abschluss- und Abgangszeugnissen müssen auch Fächer berücksich
 Prüfen Sie daher vor der Zeugniserstellung, ob alle für den jeweiligen Bildungsgang erforderlichen Fächer und Leistungen vorhanden sind.
 
 
-### 6.2.6 Mögliche Zeugnisarten im zweiten Halbjahr
+### 6.2.6 [Versetzungs- und Abschlussberechnungen durchführen](https://schild3.svws-nrw.de/zeugnisse/vorbereitung/versetzungs-abschluss-berechnungen-gruppenprozesse-lernabschnitte-versetzung.html)
+
+Nach der Noteneingabe und der Prüfung auf fehlende Noten wird für die betreffenden Schülergruppen der Gruppenprozess **„Versetzung und Abschlüsse berechnen“** ausgeführt. Grundlage ist die in der Klassen-/Versetzungstabelle hinterlegte Prüfungsordnung.
+
+Prüfen Sie die Berechnungsergebnisse und gleichen Sie sie mit den Beschlüssen der Zeugniskonferenz ab. Die Berechnung ersetzt nicht die Entscheidung der Konferenz. Anschließend werden die erforderlichen Versetzungsvermerke bzw. Abschlussangaben gepflegt.
+
+**Wichtig:** In Abschlussklassen wird kein Versetzungsvermerk benötigt, wenn die Schülerinnen und Schüler den Bildungsgang mit einem Abschluss verlassen. Fehlende Versetzungsvermerke können bei Bedarf auch nachträglich über Gruppenprozesse ergänzt werden.
+
+### 6.2.7 Mögliche Zeugnisarten im zweiten Halbjahr
 
 Im zweiten Halbjahr kommen insbesondere folgende Zeugnisarten infrage:
 
@@ -77,7 +88,6 @@ Im zweiten Halbjahr kommen insbesondere folgende Zeugnisarten infrage:
 - Abschlusszeugnisse
 - gegebenenfalls Abgangszeugnisse
 
-Die konkrete Vorbereitung und der Druck der jeweiligen Zeugnisse werden im folgenden Kapitel behandelt.
 
 
 ## 6.3 Besonderheiten bei Abschlusszeugnissen am Berufskolleg
@@ -103,8 +113,8 @@ In bestimmten Bildungsgängen der Anlage A (z. B. A02) können Schülerinnen und
 
 ### 6.3.2 [Berufliches Gymnasium (Anlage D): Abitur](https://schild3.svws-nrw.de/zeugnisse/sekundarstufen/abitur-schueler.html)
 
-Für Schülerinnen und Schüler des Beruflichen Gymnasiums (Anlage D) steht in SchILD-NRW 3 der Reiter **Schüler → Abitur** zur Verfügung. Die Abschlussberechnung erfolgt über diesen Bereich.
+Für Schülerinnen und Schüler des Beruflichen Gymnasiums (Anlage D) steht in SchILD-NRW 3 der Reiter **Schüler → Abitur** zur Verfügung. Die Abschlussberechnung erfolgt über diesen Bereich. Einen Reiter **BK-Abschluss** gibt es für diese Schülerinnen und Schüler nicht.
 
-
+Vor der Abschlussbearbeitung muss geklärt sein, welcher Abschluss für den jeweiligen Bildungsgang vorgesehen ist und welches Verfahren in SchILD-NRW 3 dafür verwendet wird.
 
 **Hinweis zu den BK-Bildungsgängen mit BK-Abschluss:** Die Darstellung und die Berechnung im Bereich **Schüler → BK-Abschluss** unterscheiden sich je nach Anlage und Bildungsgang. Die Hinweise zur BK-Abschlussberechnung in Abschnitt 6.3.1 gelten daher nicht gleichermaßen für alle Bildungsgänge am Berufskolleg. Für das Berufliche Gymnasium (Anlage D) erfolgt die Berechnung beispielsweise ausschließlich über den Abitur-Reiter.
