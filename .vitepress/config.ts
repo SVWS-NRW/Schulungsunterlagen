@@ -732,21 +732,9 @@ export default defineConfig(({ mode }) => {
 							"link": "/Fachberatung_Anleitungen/DBReparatur",
 						},
 						{
-							"text": "Reporting",
+							"text": "KAoA Nachmigrieren",
 							"collapsed": true,
-							"link": "/Fachberatung_Anleitungen/Reporting",
-							"items": [
-								{
-									"text": "Beispiel Report-Schuelerliste",
-									"collapsed": true,
-									"link": "/Fachberatung_Anleitungen/Reporting/BeispielreportSchuelerliste",
-								},
-								{
-									"text": "Übersicht",
-									"collapsed": true,
-									"link": "/Fachberatung_Anleitungen/Reporting/Uebersicht",
-								},
-							],
+							"link": "/Fachberatung_Anleitungen/KAoA_Nachmigrieren",
 						},
 						{
 							"text": "Test- und Schulungsserver",
